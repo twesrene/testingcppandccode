@@ -48,6 +48,7 @@ Contents:
 44. Convert string
 45. Word count
 46. Fibonacci
+47. Exponent
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -293,3 +294,7 @@ Fibonacci
 
 <img width="380" height="78" alt="image" src="https://github.com/user-attachments/assets/2678e298-2dcc-4277-ba70-2dd13b55e2e0" />
 
+
+Exponent
+
+<img width="381" height="95" alt="image" src="https://github.com/user-attachments/assets/c2b15b20-3206-432b-ac4d-42e141cacfb7" />
