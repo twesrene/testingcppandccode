@@ -46,7 +46,8 @@ Contents:
 42. toupper Function
 43. Guess number
 44. Convert string
-45. Woed count
+45. Word count
+46. Fibonacci
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -286,3 +287,9 @@ Convert String
 Word Count
 
 <img width="399" height="266" alt="image" src="https://github.com/user-attachments/assets/a0ff9ca7-9af5-4e33-8d45-8dfd3190bf72" />
+
+
+Fibonacci
+
+<img width="380" height="78" alt="image" src="https://github.com/user-attachments/assets/2678e298-2dcc-4277-ba70-2dd13b55e2e0" />
+
