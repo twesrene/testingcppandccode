@@ -49,6 +49,7 @@ Contents:
 45. Word count
 46. Fibonacci
 47. Exponent
+48. Class triangle
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
