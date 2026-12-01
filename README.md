@@ -299,3 +299,9 @@ Fibonacci
 Exponent
 
 <img width="381" height="95" alt="image" src="https://github.com/user-attachments/assets/c2b15b20-3206-432b-ac4d-42e141cacfb7" />
+
+
+class triangle
+
+<img width="398" height="283" alt="image" src="https://github.com/user-attachments/assets/c28e92ed-0405-43fe-83fa-793d69771dfd" />
+
