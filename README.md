@@ -50,6 +50,7 @@ Contents:
 46. Fibonacci
 47. Exponent
 48. Class triangle
+49. Constructor Triangle
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -305,3 +306,7 @@ class triangle
 
 <img width="398" height="283" alt="image" src="https://github.com/user-attachments/assets/c28e92ed-0405-43fe-83fa-793d69771dfd" />
 
+
+Constructor triangle
+
+<img width="404" height="107" alt="image" src="https://github.com/user-attachments/assets/cdc0b61a-fdee-428b-a33f-cbc1093d4a63" />
