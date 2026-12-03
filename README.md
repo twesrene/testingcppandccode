@@ -51,6 +51,7 @@ Contents:
 47. Exponent
 48. Class triangle
 49. Constructor Triangle
+50. Second Largest
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -310,3 +311,9 @@ class triangle
 Constructor triangle
 
 <img width="404" height="107" alt="image" src="https://github.com/user-attachments/assets/cdc0b61a-fdee-428b-a33f-cbc1093d4a63" />
+
+
+Second Largest
+
+<img width="392" height="84" alt="image" src="https://github.com/user-attachments/assets/1b8318f6-e7bf-4c86-ad26-dc149db5bf18" />
+
