@@ -53,6 +53,7 @@ Contents:
 49. Constructor Triangle
 50. Second Largest
 51. Set Get
+52. Test on functions
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -322,3 +323,9 @@ Second Largest
 Setter Getter
 
 <img width="397" height="127" alt="image" src="https://github.com/user-attachments/assets/dc34aeae-60a1-4082-8634-f4d50ffe01b8" />
+
+
+Test on function
+
+<img width="386" height="266" alt="image" src="https://github.com/user-attachments/assets/7a9f465a-e84c-4fd4-b0b5-0d7f6e9d7f11" />
+
