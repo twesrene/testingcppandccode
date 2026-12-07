@@ -52,8 +52,8 @@ Contents:
 48. Class triangle
 49. Constructor Triangle
 50. Second Largest
-51. Set Get
-52. Test on functions
+51. Setter Getter
+53. Test on functions
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
