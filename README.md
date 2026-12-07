@@ -52,7 +52,7 @@ Contents:
 48. Class triangle
 49. Constructor Triangle
 50. Second Largest
-51. Setter Getter
+51. Setter and Getter
 53. Test on functions
 
 How to run it:
@@ -320,7 +320,7 @@ Second Largest
 <img width="392" height="84" alt="image" src="https://github.com/user-attachments/assets/1b8318f6-e7bf-4c86-ad26-dc149db5bf18" />
 
 
-Setter Getter
+Setter and Getter
 
 <img width="397" height="127" alt="image" src="https://github.com/user-attachments/assets/dc34aeae-60a1-4082-8634-f4d50ffe01b8" />
 
