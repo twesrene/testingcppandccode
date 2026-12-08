@@ -329,3 +329,8 @@ Test on function
 
 <img width="386" height="266" alt="image" src="https://github.com/user-attachments/assets/7a9f465a-e84c-4fd4-b0b5-0d7f6e9d7f11" />
 
+
+Inheritance rectangle
+
+<img width="373" height="145" alt="image" src="https://github.com/user-attachments/assets/86469215-430d-4337-86df-31ccc14b8026" />
+
