@@ -55,6 +55,7 @@ Contents:
 51. Setter and Getter
 53. Test on functions
 54. Inheritance Circle
+55. Inheritance Rectangle
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -335,3 +336,7 @@ Inheritance Circle
 
 <img width="373" height="145" alt="image" src="https://github.com/user-attachments/assets/86469215-430d-4337-86df-31ccc14b8026" />
 
+
+Inheritance Rectangle
+
+<img width="386" height="137" alt="image" src="https://github.com/user-attachments/assets/a1cfdf5b-ac82-4629-b758-15e6ec452f29" />
