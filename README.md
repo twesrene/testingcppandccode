@@ -334,7 +334,7 @@ Test on function
 
 Inheritance Circle
 
-<img width="373" height="145" alt="image" src="https://github.com/user-attachments/assets/86469215-430d-4337-86df-31ccc14b8026" />
+<img width="391" height="160" alt="image" src="https://github.com/user-attachments/assets/eb4e8330-b74a-44bf-b3d1-74983d09e864" />
 
 
 Inheritance Rectangle
