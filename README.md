@@ -340,3 +340,9 @@ Inheritance Circle
 Inheritance Rectangle
 
 <img width="386" height="137" alt="image" src="https://github.com/user-attachments/assets/a1cfdf5b-ac82-4629-b758-15e6ec452f29" />
+
+
+Inheritance Circle
+
+<img width="396" height="97" alt="image" src="https://github.com/user-attachments/assets/ffb5598f-378f-44b1-9c10-d0ec908bf3b5" />
+
