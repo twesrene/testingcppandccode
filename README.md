@@ -57,6 +57,7 @@ Contents:
 54. Inheritance Circle
 55. Inheritance Rectangle
 56. Inheritance Employee
+57. Inheritance Student
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -351,3 +352,8 @@ Inheritance Circle
 Inheritance Employee
 
 <img width="450" height="255" alt="image" src="https://github.com/user-attachments/assets/7ee01271-f2aa-47ea-95bd-a65a74c8a5cd" />
+
+
+Inheritance Student
+
+<img width="479" height="233" alt="image" src="https://github.com/user-attachments/assets/cd5d1913-df8f-4c97-9efc-1ea5d960db0b" />
