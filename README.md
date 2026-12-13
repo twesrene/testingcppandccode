@@ -58,6 +58,7 @@ Contents:
 55. Inheritance Rectangle
 56. Inheritance Employee
 57. Inheritance Student
+58. Inheritance protected
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -357,3 +358,8 @@ Inheritance Employee
 Inheritance Student
 
 <img width="479" height="233" alt="image" src="https://github.com/user-attachments/assets/cd5d1913-df8f-4c97-9efc-1ea5d960db0b" />
+
+
+Inheritance protected
+
+<img width="388" height="104" alt="image" src="https://github.com/user-attachments/assets/d927d924-2a16-499a-b666-1aa34e013306" />
