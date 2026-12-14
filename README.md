@@ -59,6 +59,7 @@ Contents:
 56. Inheritance Employee
 57. Inheritance Student
 58. Inheritance protected
+59. Class Friend
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
