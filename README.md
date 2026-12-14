@@ -364,3 +364,8 @@ Inheritance Student
 Inheritance protected
 
 <img width="388" height="104" alt="image" src="https://github.com/user-attachments/assets/d927d924-2a16-499a-b666-1aa34e013306" />
+
+
+Class Friend
+
+<img width="961" height="129" alt="image" src="https://github.com/user-attachments/assets/c3369036-f7ab-43a1-bfd7-05c506424561" />
