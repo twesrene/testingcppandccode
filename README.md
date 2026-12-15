@@ -60,6 +60,7 @@ Contents:
 57. Inheritance Student
 58. Inheritance protected
 59. Class Friend
+60. Mathbook class
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -369,3 +370,8 @@ Inheritance protected
 Class Friend
 
 <img width="961" height="129" alt="image" src="https://github.com/user-attachments/assets/c3369036-f7ab-43a1-bfd7-05c506424561" />
+
+
+Mathbook class
+
+<img width="398" height="52" alt="image" src="https://github.com/user-attachments/assets/96c63d9e-f173-484f-b898-7e4db6d66b77" />
