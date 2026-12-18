@@ -61,6 +61,7 @@ Contents:
 58. Inheritance protected
 59. Class Friend
 60. Mathbook class
+61. Area class
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -375,3 +376,8 @@ Class Friend
 Mathbook class
 
 <img width="398" height="52" alt="image" src="https://github.com/user-attachments/assets/96c63d9e-f173-484f-b898-7e4db6d66b77" />
+
+
+Area class
+
+<img width="396" height="96" alt="image" src="https://github.com/user-attachments/assets/e0c3c7d7-f409-4920-b558-8fe35b13326c" />
