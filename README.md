@@ -62,6 +62,7 @@ Contents:
 59. Class Friend
 60. Mathbook class
 61. Area class
+62. Template class
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -381,3 +382,8 @@ Mathbook class
 Area class
 
 <img width="396" height="96" alt="image" src="https://github.com/user-attachments/assets/e0c3c7d7-f409-4920-b558-8fe35b13326c" />
+
+
+Temp class
+
+<img width="407" height="104" alt="image" src="https://github.com/user-attachments/assets/2f602a9a-c9b5-4048-989d-b670db1c6d83" />
