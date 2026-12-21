@@ -63,6 +63,7 @@ Contents:
 60. Mathbook class
 61. Area class
 62. Template class
+63. Namespace
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -387,3 +388,8 @@ Area class
 Temp class
 
 <img width="407" height="104" alt="image" src="https://github.com/user-attachments/assets/2f602a9a-c9b5-4048-989d-b670db1c6d83" />
+
+
+Namespace
+
+<img width="404" height="87" alt="image" src="https://github.com/user-attachments/assets/d8191f31-9ee0-4f76-b6de-1f4200899838" />
