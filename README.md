@@ -64,6 +64,7 @@ Contents:
 61. Area class
 62. Template class
 63. Namespace
+64. Vector largest smallest
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -393,3 +394,8 @@ Temp class
 Namespace
 
 <img width="404" height="87" alt="image" src="https://github.com/user-attachments/assets/d8191f31-9ee0-4f76-b6de-1f4200899838" />
+
+
+Vector largest smallest
+
+<img width="398" height="182" alt="image" src="https://github.com/user-attachments/assets/ebe8e81b-6c3b-4624-8536-e6eb48323f93" />
