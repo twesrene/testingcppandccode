@@ -66,6 +66,7 @@ Contents:
 63. Namespace
 64. Vector largest smallest
 65. Vector number
+66. Template value
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -405,3 +406,8 @@ Vector largest smallest
 Vector number
 
 <img width="408" height="154" alt="image" src="https://github.com/user-attachments/assets/99db9e6b-233a-4177-954c-14832f9936ab" />
+
+
+Template Value
+
+<img width="393" height="109" alt="image" src="https://github.com/user-attachments/assets/0884a14f-7636-4005-b467-4591b086e5dc" />
