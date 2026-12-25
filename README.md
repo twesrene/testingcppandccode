@@ -67,6 +67,7 @@ Contents:
 64. Vector largest smallest
 65. Vector number
 66. Template value
+67. Template add
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -411,3 +412,8 @@ Vector number
 Template Value
 
 <img width="393" height="109" alt="image" src="https://github.com/user-attachments/assets/0884a14f-7636-4005-b467-4591b086e5dc" />
+
+
+Template add
+
+<img width="381" height="104" alt="image" src="https://github.com/user-attachments/assets/84474a63-6514-45c3-bd7b-9725016462e0" />
