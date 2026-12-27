@@ -68,6 +68,7 @@ Contents:
 65. Vector number
 66. Template value
 67. Template add
+68. Vector average
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -417,3 +418,8 @@ Template Value
 Template add
 
 <img width="381" height="104" alt="image" src="https://github.com/user-attachments/assets/84474a63-6514-45c3-bd7b-9725016462e0" />
+
+
+Vector Average
+
+<img width="386" height="155" alt="image" src="https://github.com/user-attachments/assets/8ad77122-9e11-4696-8cfc-97d8dc24e29d" />
