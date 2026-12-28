@@ -69,6 +69,7 @@ Contents:
 66. Template value
 67. Template add
 68. Vector average
+69. Template array
 
 How to run it:
 1. If you have CodeBlocks / Dev C++ you can just copy the code and run it normally ( Remember to set to corresponding program .cpp for c++ and .c for c)
@@ -423,3 +424,8 @@ Template add
 Vector Average
 
 <img width="386" height="155" alt="image" src="https://github.com/user-attachments/assets/8ad77122-9e11-4696-8cfc-97d8dc24e29d" />
+
+
+Template Array
+
+<img width="379" height="99" alt="image" src="https://github.com/user-attachments/assets/bca2a3fa-48e4-4e8b-86c3-4c3c451f2e44" />
